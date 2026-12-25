@@ -1,0 +1,30 @@
+{
+  "name": "dudu-and-bubu",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx tests/nav.test.ts && tsx tests/kiss.test.ts && tsx tests/e2e.test.ts && tsx tests/scene2.test.ts && tsx tests/scene3.test.ts && tsx tests/mobile.test.tsx && tsx tests/mobile2.test.tsx && tsx tests/mobile3.test.tsx && tsx tests/scene4.test.ts && tsx tests/scene4-chain.test.ts && tsx tests/mobile4.test.tsx && tsx tests/mission2.test.ts && tsx tests/mobile5.test.tsx && tsx tests/mission2b.test.ts && tsx tests/mobile6.test.tsx && tsx tests/mission2c.test.ts && tsx tests/mobile7.test.tsx && tsx tests/mission2d.test.ts && tsx tests/mobile8.test.tsx && tsx tests/mission2e.test.ts && tsx tests/mobile9.test.tsx && tsx tests/menu.test.tsx && tsx tests/story-gate.test.ts && tsx tests/story.test.ts"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "0.170.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^31.3.0",
+    "tsx": "^4.19.2",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11"
+  }
+}
